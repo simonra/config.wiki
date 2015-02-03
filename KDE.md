@@ -19,3 +19,6 @@ System Settings -> Workspace Behavior -> Virtual Desktops
 
 ### Change what dragging window to screen edges does
 System Settings -> Workspace Behavior -> Screen Edges
+
+### Make desktop show content of Desktop folder
+Right click the desktop -> Desktop Settings -> View -> Layout: Folder
