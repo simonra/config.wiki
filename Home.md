@@ -1,0 +1,1 @@
+Various applications where I've found no simpler methods for backing up and restoring configurations than simply setting them again manually, so here are guides
